@@ -362,7 +362,7 @@ html:has(.appointment-section)::-webkit-scrollbar-thumb {
     width: 100%;
     height: auto;
     max-height: 420px;
-    object-fit: cover;
+    object-fit: contain;
   }
 
   .cta {
