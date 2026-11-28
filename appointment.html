@@ -1,0 +1,267 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Appointment | Royal Beauty Hairline</title>
+     <link rel="stylesheet" href="style.css">
+
+<style>
+
+      * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial;
+      line-height: 1.7;
+      color: #333;
+      background-color: #fff;
+    }
+
+    
+    .navbar {
+      background: #111;
+      padding: 18px 6%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .logo {
+      color: #d4af37;
+      font-size: 1.5rem;
+      font-weight: 700;
+      text-decoration: none;
+      letter-spacing: 1px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 28px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: #fff;
+      text-decoration: none;
+      font-size: 0.95rem;
+      transition: color 0.3s;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: #d4af37;
+    }
+    
+ 
+    .page-header h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 50px;
+      color: #c9a227;            
+      margin-bottom: 10px;
+    }
+ 
+    .page-header p {
+      font-size: 18px;
+      color: #e8a0bf;             
+      letter-spacing: 3px;
+    }
+
+
+        .site-header {
+            background-color: #171717;
+            color: white;
+            text-align: center;
+            padding: 30px 15px;
+            border-bottom: 4px solid #c9a227;
+        }
+ 
+        .site-header h1 {
+            color: #d6b449;
+            font-size: 30px;
+            margin-bottom: 5px;
+        }
+ 
+        .appointment-section {
+            background: #0b0b0b;
+            color: white;
+            padding: 50px 20px;
+            min-height: 80vh;
+        }
+        .appointment-container {
+            max-width: 700px;
+            margin: auto;
+        }
+        .appointment-section h1 {
+            color: #e6b84c;
+            text-align: center;
+            font-size: 40px;
+            margin-bottom: 10px;
+        }
+        .appointment-intro {
+            text-align: center;
+            color: #f0b9cc;
+            margin-bottom: 35px;
+        }
+        .appointment-form {
+            background: #171717;
+            padding: 30px;
+            border: 1px solid #b8913c;
+            border-radius: 12px;
+        }
+        .form-group {
+            margin-bottom: 20px;
+        }
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            color: #e6b84c;
+        }
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #777;
+            border-radius: 5px;
+            background: #fff;
+            color: #111;
+            font-size: 16px;
+            box-sizing: border-box;
+        }
+        .form-group textarea {
+            min-height: 100px;
+            resize: vertical;
+        }
+        .book-button {
+            width: 100%;
+            padding: 14px;
+            background: #e6b84c;
+            color: #111;
+            border: none;
+            border-radius: 5px;
+            font-size: 17px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        .book-button:hover {
+            background: #f5d477;
+        }
+        .appointment-note {
+            text-align: center;
+            margin-top: 20px;
+            color: #ddd;
+        }
+        @media (max-width: 600px) {
+            .appointment-section h1 {
+                font-size: 32px;
+            }
+            .appointment-form {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+
+<body>
+
+    
+    <header>
+        <nav class="navbar">
+        <ul class="nav-links">
+        <div class="logo">Royal Beauty Hairline</div>
+       <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="services.html">Services</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="appointment.html">Appointment</a>
+            
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+ 
+
+ 
+
+    <section class="appointment-section">
+        <div class="appointment-container">
+
+
+            <h1>Book an Appointment</h1>
+            <p class="appointment-intro">
+                Beauty | Confidence | You
+                <br>
+                Schedule your beauty appointment with us.
+            </p>
+ 
+       <form class="appointment-form" action="#" method="get">
+
+              <div class="form-group">
+                    <label for="fullname">Full Name</label>
+                    <input type="text" id="fullname" name="fullname"
+                           autocomplete="name" required>
+              </div>
+
+               <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone"
+                           autocomplete="tel" required>
+               </div>
+
+                <div class="form-group">
+                    <label for="service">Choose a Service</label>
+                    <select id="service" name="service" required>
+                        <option value="">Select a service</option>
+                        <option value="Hair Installation">Hair Installation</option>
+                        <option value="Wig Styling">Wig Styling</option>
+                        <option value="Hair Braiding">Hair Braiding</option>
+                        <option value="Hair Styling">Hair Styling</option>
+                    </select>
+                </div>
+
+
+                <div class="form-group">
+                    <label for="date"> Date</label>
+                    <input type="date" id="date" name="date" required>
+                </div>
+                <div class="form-group">
+                    <label for="time">Time</label>
+                    <input type="time" id="time" name="time" required>
+                </div>
+
+
+                <div class="form-group">
+                    <label for="message">Additional Information</label>
+                    <textarea id="message" name="message"
+                              placeholder="Tell us what style you want"></textarea>
+                </div>
+
+                <button type="submit" class="book-button">
+                    Request Appointment
+                </button>
+
+            </form>
+
+               <p class="appointment-note">
+                We look forward to welcoming you!
+               </p>
+     </div>
+</section>
+ 
+    
+    <footer>
+        <p>&copy; 2026 Royal Beauty Hairline. All rights reserved.</p>
+    </footer>
+
+    
+</body>
+</html>

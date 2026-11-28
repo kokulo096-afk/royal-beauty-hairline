@@ -1,0 +1,249 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | Royal Beauty Hairline</title>
+    <link rel="stylesheet" href="style.css">
+  
+ 
+    <style>
+
+         * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial;
+      line-height: 1.7;
+      color: #333;
+      background-color: #fff;
+    }
+
+    .gallery-section {
+            padding: 50px 6%;
+            text-align: center;
+            background: #0b0b0b;
+            color: #d4af37 ; 
+            min-height: 80vh;
+     }
+        
+        
+          
+    .page-header {
+      text-align: center;
+      padding: 80px 20px 40px;
+    }
+
+     .navbar {
+      background: #111;
+      padding: 18px 6%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+     .logo {
+      color: #d4af37;
+      font-size: 1.5rem;
+      font-weight: 700;
+      text-decoration: none;
+      letter-spacing: 1px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 28px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: #fff;
+      text-decoration: none;
+      font-size: 0.95rem;
+      transition: color 0.3s;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: #d4af37;
+    }
+ 
+    .page-header h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 50px;
+      color: #c9a227;            
+      margin-bottom: 10px;
+    }
+ 
+    .page-header p {
+      font-size: 18px;
+      color: #e8a0bf;             
+      letter-spacing: 3px;
+    }
+
+
+        .site-header {
+            background-color: #171717;
+            color: white;
+            text-align: center;
+            padding: 30px 15px;
+            border-bottom: 4px solid #c9a227;
+        }
+ 
+        .site-header h1 {
+            color: #d6b449;
+            font-size: 30px;
+            margin-bottom: 5px;
+        }
+ 
+        
+        
+ 
+        .gallery-section h1 {
+            color: #e6b84c;
+            font-size: 42px;
+            margin-bottom: 10px;
+        }
+ 
+        .gallery-section .subtitle {
+            color: #f0b9cc;
+            margin-bottom: 40px;
+        }
+ 
+        .gallery-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+ 
+        .gallery-item {
+            overflow: hidden;
+            border-radius: 10px;
+            border: 1px solid #b8913c;
+        }
+ 
+        .gallery-item img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.4s;
+        }
+ 
+        .gallery-item img:hover {
+            transform: scale(1.05);
+        }
+ 
+        .gallery-item h3 {
+            color: #e6b84c;
+            padding: 12px;
+        }
+ 
+        @media (max-width: 768px) {
+            .gallery-container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+ 
+        @media (max-width: 480px) {
+            .gallery-container {
+                grid-template-columns: 1fr;
+            }
+ 
+            .gallery-section h1 {
+                font-size: 32px;
+            }
+        }
+    </style>
+</head>
+ 
+<body>
+  <header>
+        <nav class="navbar">
+        <ul class="nav-links">
+        <div class="logo">Royal Beauty Hairline</div>
+
+      <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="services.html">Services</a>
+            <a href="gallery.html" class="active">Gallery</a>
+            <a href="appointment.html">Appointment</a>
+            
+            <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+ 
+
+    <section class="gallery-section">
+           <h1>Our Gallery</h1>
+ 
+            <div class="gallery-container">
+
+        <div class="gallery-item">
+                <img src="images/image1.jpg" alt="Beautiful hairstyle">
+                <h3>Beautiful Hairstyles</h3>
+        </div>
+
+ 
+        <div class="gallery-item">
+                <img src="images/image2.jpg" alt="beautiful">
+                <h3>Hair Installation</h3>
+        </div>
+
+ 
+        <div class="gallery-item">
+                <img src="images/image3.jpg" alt="Salon hairstyle">
+                <h3>Beautiful Picture</h3>
+        </div>
+
+ 
+        <div class="gallery-item">
+                <img src="images/image4.jpg" alt="Hair styling">
+                <h3>Hair Styling</h3>
+        </div>
+
+ 
+        <div class="gallery-item">
+                <img src="images/image5.jpg" alt="Beautiful nail">
+                <h3>Nail designing</h3>
+        </div>
+
+
+        <div class="gallery-item">
+                <img src="images/image6.jpg" alt="Salon beauty">
+                <h3>Beautiful Nail</h3>
+        </div>
+ 
+
+         <div class="gallery-item">
+                <img src="images/photoshoot.jpg" alt="Beautiful hairstyle">
+                <h3>Salon Beauty</h3>
+         </div>
+
+         <div class="gallery-item">
+                <img src="images/makeup.jpeg" alt="Beautiful makeup">
+                <h3>Beautiful Makeup</h3>
+         </div>
+
+        <div class="gallery-item">
+                <img src="images/hairinstallation.jpeg" alt="beautiful hairstyle">
+                <h3> Beautiful Hairstyles</h3>
+        </div>
+    </div>
+</section>
+ 
+    
+    <footer>
+        <p>&copy; 2026 Royal Beauty Hairline. All rights reserved.</p>
+    </footer>
+    
+ </body>
+</html>

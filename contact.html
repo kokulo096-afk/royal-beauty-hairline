@@ -1,0 +1,321 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ 
+    <title>Royal Beauty Hairline - Contact Form</title>
+    <link rel="stylesheet" href="style.css">
+ 
+    <style>
+    
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+ 
+        body {
+            font-family: Arial;
+            background-color: #f5f0e8;
+            color: #292929;
+            line-height: 1.6;
+        }
+ 
+    .page-header {
+      text-align: center;
+      padding: 80px 20px 40px;
+    }
+
+     .navbar {
+      background: #111;
+      padding: 18px 6%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+     .logo {
+      color: #d4af37;
+      font-size: 1.5rem;
+      font-weight: 700;
+      text-decoration: none;
+      letter-spacing: 1px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 28px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: #fff;
+      text-decoration: none;
+      font-size: 0.95rem;
+      transition: color 0.3s;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: #d4af37;
+    }
+ 
+    .page-header h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 50px;
+      color: #c9a227;            
+      margin-bottom: 10px;
+    }
+ 
+    .page-header p {
+      font-size: 18px;
+      color: #e8a0bf;             
+      letter-spacing: 3px;
+    }
+
+
+        .site-header {
+            background-color: #171717;
+            color: white;
+            text-align: center;
+            padding: 30px 15px;
+            border-bottom: 4px solid #c9a227;
+        }
+ 
+        .site-header h1 {
+            color: #d6b449;
+            font-size: 30px;
+            margin-bottom: 5px;
+        }
+ 
+    
+        .contact-section {
+            padding: 45px 15px;
+        }
+ 
+        .contact-container {
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 30px;
+            background-color: white;
+            border-top: 5px solid #c9a227;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.12);
+        }
+ 
+        .contact-container h2 {
+            text-align: center;
+            color: #b08d20;
+            margin-bottom: 10px;
+        }
+ 
+        .intro {
+            text-align: center;
+            color: #666;
+            margin-bottom: 28px;
+        }
+ 
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+ 
+        .form-group label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+ 
+        .form-group input,
+        .form-group textarea {
+            display: block;
+            width: 100%;
+            padding: 12px;
+            font-family: Arial, sans-serif;
+            font-size: 15px;
+            color: #222;
+            background-color: #fafafa;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+ 
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border: 2px solid #c9a227;
+            background-color: white;
+        }
+ 
+        .form-group textarea {
+            min-height: 140px;
+            resize: vertical;
+        }
+ 
+        
+        .gender-group {
+            margin-bottom: 25px;
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+ 
+        .gender-group legend {
+            padding: 0 5px;
+            font-weight: bold;
+        }
+ 
+        .gender-option {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            margin: 10px 12px 5px 0;
+        }
+ 
+        
+        .submit-btn {
+            display: block;
+            width: 100%;
+            padding: 14px;
+            background-color: #c9a227;
+            color: #171717;
+            font-size: 16px;
+            font-weight: bold;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+ 
+        .submit-btn:hover {
+            background-color: #171717;
+            color: white;
+        }
+ 
+        
+        .site-footer {
+            padding: 20px 15px;
+            background-color: #171717;
+            color: white;
+            text-align: center;
+            font-size: 14px;
+            border-top: 3px solid #c9a227;
+        }
+ 
+        
+        @media (max-width: 600px) {
+            .site-header h1 {
+                font-size: 24px;
+            }
+ 
+            .contact-section {
+                padding: 25px 12px;
+            }
+ 
+            .contact-container {
+                padding: 22px 16px;
+            }
+        }
+    </style>
+</head>
+ 
+<body>
+<header class="site-header">
+
+  <nav class="navbar">
+    <a href="index.html" class="logo">Royal Beauty Hairline</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="appointment.html">Appointment</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+        <h1>Royal Beauty Hairline</h1>
+        <p>Beauty, Elegance and Excellence</p>
+</header>
+ 
+    <main class="contact-section">
+        <div class="contact-container">
+ 
+            <h2>Contact Form</h2>
+ 
+            <p class="intro">
+                Have a question or want to book an appointment?
+                Send us a message.
+            </p>
+ 
+            <form class="contact-form"
+                  action="https://formsubmit.co/YOUR_EMAIL@gmail.com"
+                  method="POST">
+ 
+                <input type="hidden" name="_subject"
+                       value="New Message - Royal Beauty Hairline">
+ 
+                <input type="hidden" name="_captcha" value="true">
+ 
+                <div class="form-group">
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email" name="email"
+                           placeholder="Enter your email address" required>
+                </div>
+ 
+                <div class="form-group">
+                    <label for="contact">Contact Number:</label>
+                    <input type="tel" id="contact" name="contact"
+                           placeholder="Enter your phone number" required>
+                </div>
+ 
+                <div class="form-group">
+                    <label for="name">Your Name:</label>
+                    <input type="text" id="fullname" name="fullname"
+                           placeholder="Enter your full name" required>
+                </div>
+ 
+                <div class="form-group">
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" rows="6"
+                              placeholder="Type your message here..."
+                              required></textarea>
+                </div>
+ 
+                <fieldset class="gender-group">
+                    <legend>Gender (optional)</legend>
+ 
+                    <label class="gender-option">
+                        <input type="radio" name="gender" value="Male">
+                        Male
+                    </label>
+ 
+                    <label class="gender-option">
+                        <input type="radio" name="gender" value="Female">
+                        Female
+                    </label>
+ 
+                    <label class="gender-option">
+                        <input type="radio" name="gender" value="Other">
+                        Other
+                    </label>
+                </fieldset>
+ 
+                <button type="submit" class="submit-btn">
+                    Send Message
+                </button>
+ 
+            </form>
+        </div>
+    </main>
+ 
+    <footer class="site-footer">
+        <p>&copy; 2026 Royal Beauty Hairline. All rights reserved.</p>
+    </footer>
+   <script src="script.js"></script>
+</body>
+</html>

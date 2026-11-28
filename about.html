@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | Royal Beauty Hairline</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial;
+      line-height: 1.7;
+      color: #333;
+      background-color: #fff;
+    }
+
+    
+    .navbar {
+      background: #111;
+      padding: 18px 6%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .logo {
+      color: #d4af37;
+      font-size: 1.5rem;
+      font-weight: 700;
+      text-decoration: none;
+      letter-spacing: 1px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 28px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: #fff;
+      text-decoration: none;
+      font-size: 0.95rem;
+      transition: color 0.3s;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: #d4af37;
+    }
+
+    
+    .about-hero {
+      background: linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.75)),
+                  url(images/salon-view.jpg) center/cover no-repeat;
+      height: 50vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: white;
+    }
+
+    .about-hero h1 {
+      font-size: 3rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+      margin-bottom: 10px;
+    }
+
+    .about-hero p {
+      font-size: 1.15rem;
+      color: #d4af37;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+    }
+
+    
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 70px 25px;
+    }
+
+    .intro {
+      text-align: center;
+      font-size: 1.15rem;
+      color: #555;
+      margin-bottom: 60px;
+      line-height: 1.85;
+    }
+
+    .section {
+      margin-bottom: 55px;
+    }
+
+    .section h2 {
+      font-size: 1.9rem;
+      color: #111;
+      margin-bottom: 18px;
+      position: relative;
+      padding-bottom: 12px;
+    }
+
+    .section h2::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 50px;
+      height: 3px;
+      background: #d4af37;
+    }
+
+    .section p {
+      color: #555;
+      margin-bottom: 16px;
+      font-size: 1.05rem;
+    }
+
+    
+    .services-list {
+      list-style: none;
+      margin: 25px 0 20px;
+    }
+
+    .services-list li {
+      padding: 14px 0;
+      padding-left: 28px;
+      position: relative;
+      color: #444;
+      font-size: 1.05rem;
+      border-bottom: 1px solid #f0f0f0;
+    }
+
+    .services-list li:last-child {
+      border-bottom: none;
+    }
+
+    .services-list li::before {
+      content: "✦";
+      position: absolute;
+      left: 0;
+      color: #d4af37;
+      font-size: 1rem;
+    }
+
+    
+    .why-list {
+      list-style: none;
+      margin-top: 15px;
+    }
+
+    .why-list li {
+      padding: 14px 0;
+      padding-left: 32px;
+      position: relative;
+      color: #444;
+      font-size: 1.05rem;
+      border-bottom: 1px solid #f0f0f0;
+    }
+
+    .why-list li:last-child {
+      border-bottom: none;
+    }
+
+    .why-list li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      color: #d4af37;
+      font-weight: bold;
+      font-size: 1.15rem;
+    }
+
+    
+    .closing {
+      text-align: center;
+      margin-top: 70px;
+      padding: 45px 25px;
+      background: pink;
+      border-radius: 12px;
+    }
+
+    .closing h3 {
+      font-size: 1.7rem;
+      color: black;
+      margin-bottom: 12px;
+    }
+
+    .closing p {
+      color: red;
+      font-size: 1.1rem;
+    }
+
+    
+    footer {
+      background: #0a0a0a;
+      color: #aaa;
+      text-align: center;
+      padding: 25px;
+      font-size: 0.9rem;
+    }
+
+    footer span {
+      color: #d4af37;
+    }
+
+    
+    @media (max-width: 768px) {
+      .about-hero h1 {
+        font-size: 2.3rem;
+      }
+
+      .nav-links {
+        gap: 16px;
+        font-size: 0.85rem;
+      }
+
+      .container {
+        padding: 50px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  
+  <nav class="navbar">
+    <a href="index.html" class="logo">Royal Beauty Hairline</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html" >About Us</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="appointment.html">Appointment</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  
+  <section class="about-hero">
+    <div>
+      <h1>About Royal Beauty Hairline</h1>
+      <p>Beauty • Confidence • You</p>
+    </div>
+  </section>
+
+  
+  <div class="container">
+    <p class="intro">
+         At Royal Beauty Hairline, we believe beauty is power, confidence is style, and every client deserves to feel like royalty. We specialize in premium hair installation, expert braiding, professional makeup, stylish nails, and high-quality photo shoots — all carefully designed to help you look and feel your absolute best. Our goal is simple: to transform your appearance while elevating your confidence from the inside out.
+    </p>
+
+    
+    <div class="section">
+      <h2>Our Story</h2>
+      <p>
+        Royal Beauty Hairline was born from a deep passion for transforming looks and boosting confidence. What began as a personal love for hair artistry and beauty has grown into a trusted full-service beauty destination. Over time, we have built a space where every client is welcomed with care, treated with precision, and left feeling completely luxurious.
+      </p>
+      <p>
+        We understand that your hair, makeup, and overall appearance are more than just services — they are powerful expressions of who you are. That’s why we take the time to truly listen, understand your unique vision, and create results that make you walk out feeling unstoppable, radiant, and completely yourself. Every transformation we create is a celebration of beauty, individuality, and confidence.
+      </p>
+  </div>
+
+    
+    <div class="section">
+      <h2>What We Offer</h2>
+      <p>We provide a complete range of beauty services under one roof, carefully crafted to meet all your needs:</p>
+      <ul class="services-list">
+        <li><strong>Hair Installation</strong> – Flawless, natural-looking installs that blend seamlessly with your own hair. We focus on comfort, durability, and a finish so realistic that no one will know it’s not your natural hair.</li>
+        <li><strong>Hair Braiding</strong> – Protective styles that turn heads. From classic braids to modern creative designs, we create beautiful, long-lasting styles that protect your natural hair while making a bold statement.</li>
+        <li><strong>Makeup</strong> – From soft, everyday glam to bold, red-carpet-ready looks. Our makeup artists enhance your natural features and create finishes that last all day or night.</li>
+        <li><strong>Nails</strong> – Clean, stylish, and long-lasting finishes. Whether you prefer classic elegance or trendy designs, we deliver perfectly polished nails that complete your overall look.</li>
+        <li><strong>Photo Shoots</strong> – Capture your beauty in its best light. Our professional photo sessions are designed to showcase your transformation and give you stunning images you can treasure forever.</li>
+      </ul>
+      <p>
+        Whether you’re getting ready for a special occasion, a big event, or simply treating yourself, we’re here to make you feel truly royal.
+      </p>
+    </div>
+
+    
+    <div class="section">
+      <h2>Our Mission</h2>
+      <p>
+        Our mission is to empower every client with exceptional beauty services that enhance natural features, build lasting confidence, and create unforgettable memories. We combine expert skill, creative vision, and genuine care to deliver results that speak for themselves. At Royal Beauty Hairline, we don’t just change how you look — we help you feel more confident, more beautiful, and more like the best version of yourself.
+      </p>
+    </div>
+
+    
+    <div class="section">
+      <h2>Why Choose Us</h2>
+      <ul class="why-list">
+        <li><strong>Personalized Attention</strong> – Every client receives individual care. We take time to understand your preferences, lifestyle, and goals before recommending any service.</li>
+        <li><strong>Attention to Detail & Quality</strong> – We never rush. Every strand, every stroke of makeup, and every nail is handled with precision and high-quality products.</li>
+        <li><strong>Welcoming & Professional Environment</strong> – From the moment you arrive, you’ll feel comfortable, respected, and well taken care of in a clean and relaxing space.</li>
+        <li><strong>Confidence-Focused Results</strong> – Our services are designed not just to make you look good, but to make you feel powerful, elegant, and completely confident when you leave.</li>
+      </ul>
+    </div>
+
+    
+    <div class="closing">
+      <h3>Come experience the royal treatment.</h3>
+      <p>Your beauty journey starts here — and we’re honored to be part of it.</p>
+    </div>
+
+  </div>
+
+  
+  <footer>
+    <p>&copy; 2025 <span>Royal Beauty Hairline</span>. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>

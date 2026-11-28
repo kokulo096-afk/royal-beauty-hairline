@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Services | Royal Beauty Hair Line</title>
+ 
+  
+  
+ 
+  <style>
+    
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+ 
+    body {
+      font-family: Arial;
+    background-color: black;
+      color: #f5f5f5;             
+    }
+ 
+    
+    .page-header {
+      text-align: center;
+      padding: 80px 20px 40px;
+    }
+
+     .navbar {
+      background: #111;
+      padding: 18px 6%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+     .logo {
+      color: #d4af37;
+      font-size: 1.5rem;
+      font-weight: 700;
+      text-decoration: none;
+      letter-spacing: 1px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 28px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: #fff;
+      text-decoration: none;
+      font-size: 0.95rem;
+      transition: color 0.3s;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: #d4af37;
+    }
+ 
+    .page-header h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 50px;
+      color: #c9a227;            
+      margin-bottom: 10px;
+    }
+ 
+    .page-header p {
+      font-size: 18px;
+      color: #e8a0bf;             
+      letter-spacing: 3px;
+    }
+ 
+    
+    .services {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 40px 20px 80px;
+    }
+ 
+  
+    .service {
+      display: flex;              
+      align-items: center;
+      gap: 50px;                   
+      margin-bottom: 60px;        
+      padding-bottom: 60px;
+      border-bottom: 1px solid #333;
+    }
+ 
+    
+    .service:last-child {
+      border-bottom: none;
+    }
+ 
+    
+    .text {
+      flex: 1;
+    }
+ 
+    .number {
+      color: #c9a227;
+      font-size: 25px;
+      letter-spacing: 2px;
+      margin-bottom: 8px;
+    }
+ 
+    .text h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 40px;
+      color: #c9a227;
+      margin-bottom: 12px;
+    }
+ 
+    .text p {
+      font-size: 20px;
+      color: #cccccc;
+      margin-bottom: 20px;
+      line-height: 1.6;
+    }
+ 
+    
+    .btn {
+      display: inline-block;
+      padding: 12px 28px;
+      background-color: #c9a227;
+      color: #111;
+      text-decoration: none;
+      font-weight: 600;
+      border-radius: 4px;
+    }
+ 
+    .btn:hover {
+      background-color: #e0b84a;
+    }
+ 
+    
+    .image {
+      flex: 1;
+      min-width: 0;
+    }
+ 
+    .image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+    }
+ 
+    
+    .cta {
+      text-align: center;
+      padding: 70px 20px;
+      background-color: #111;
+    }
+ 
+    .cta h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 36px;
+      color: #c9a227;
+      margin-bottom: 10px;
+    }
+ 
+    .cta p {
+      color: #e8a0bf;
+      margin-bottom: 25px;
+      font-size: 18px;
+    }
+ 
+    
+    @media (max-width: 800px) {
+      .service {
+        flex-direction: column;   
+        text-align: center;
+      }
+
+      .nav-links {
+        gap: 16px;
+        font-size: 0.85rem;
+      }
+    }
+  </style>
+</head>
+
+
+
+
+
+<body>
+
+  <nav class="navbar">
+    <a href="index.html" class="logo">Royal Beauty Hairline</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="appointment.html">Appointment</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+ 
+  
+  <div class="page-header">
+    <h1>Our Services</h1>
+    <p>Beauty | Confidence | You</p>
+  </div>
+ 
+  
+    <div class="services">
+    <div class="text">
+        <div class="number">01</div>
+        <h2>Hair Installation</h2>
+        <p>Premium hair installations for a flawless, seamless look. From full lace wigs to closures and frontals.</p>
+        <a href="appointment.html" class="btn">Book Now</a>
+      </div>
+      <div class="image">
+        <img src="images/hairinstallation.jpeg" alt="Hair Installation">
+      </div>
+    </div>
+ 
+    
+    <div class="service">
+      <div class="text">
+        <div class="number">02</div>
+        <h2>Hair Braiding</h2>
+        <p>Intricate braids, cornrows, knotless, goddess and protective styles that protect and elevate your hair.</p>
+        <a href="appointment.html" class="btn">Book Now</a>
+      </div>
+      <div class="image">
+        <img src="images/hair-braiding.jpg" alt="Hair Braiding">
+      </div>
+    </div>
+ 
+    
+    <div class="service">
+      <div class="text">
+        <div class="number">03</div>
+        <h2>Makeup</h2>
+        <p>Flawless makeup for every occasion. Soft glam, full glam, bridal or editorial looks.</p>
+        <a href="appointment.html" class="btn">Book Now</a>
+      </div>
+      <div class="image">
+        <img src="images/makeup.jpeg" alt="Makeup">
+      </div>
+    </div>
+ 
+    
+    <div class="service">
+      <div class="text">
+        <div class="number">04</div>
+        <h2>Nails</h2>
+        <p>Luxury nail designs with precision and care. Acrylics, gel, and custom nail art.</p>
+        <a href="appointment.html" class="btn">Book Now</a>
+      </div>
+      <div class="image">
+        <img src="images/image6.jpg" alt="Nails">
+      </div>
+    </div>
+ 
+  
+    <div class="service">
+      <div class="text">
+        <div class="number">05</div>
+        <h2>Manicure & Pedicure</h2>
+        <p>Relax and rejuvenate with our luxurious manicure and pedicure treatments.</p>
+        <a href="appointment.html" class="btn">Book Now</a>
+      </div>
+      <div class="image">
+        <img src="images/manicure-pedicure.jpg" alt="Manicure & Pedicure">
+      </div>
+    </div>
+ 
+    
+    <div class="service">
+      <div class="text">
+        <div class="number">06</div>
+        <h2>Photo Shoot</h2>
+        <p>Professional beauty photography sessions that capture your glow and confidence.</p>
+        <a href="appointment.html" class="btn">Book Now</a>
+       </div>
+       <div class="image">
+        <img src="images/photoshoot.jpg" alt="Photo Shoot">
+      </div>
+    </div>
+ 
+    
+    <div class="service">
+      <div class="text">
+        <div class="number">07</div>
+        <h2>Hair Sales</h2>
+        <p>100% Human Hair and Synthetic Hair. Premium quality for every style and budget.</p>
+        <a href="appointment.html" class="btn">Book Now</a>
+      </div>
+      <div class="image">
+        <img src="images/hair-sales.jpg" alt="Hair Sales">
+      </div>
+    </div>
+ 
+    
+    <div class="service">
+      <div class="text">
+        <div class="number">08</div>
+        <h2>Hair Products</h2>
+        <p>Professional hair care products to maintain, nourish and style your hair at home.</p>
+        <a href="appointment.html" class="btn">Book Now</a>
+      </div>
+      <div class="image">
+        <img src="images/hair-products.jpg" alt="Hair Products">
+      </div>
+    </div>
+   </div>
+ 
+  
+  <div class="cta">
+    <h2>Ready to Glow?</h2>
+    <p>Book your appointment today and experience the Royal treatment.</p>
+    <a href="appointment.html" class="btn">Book Appointment</a>
+  </div>
+
+</body>
+</html>
