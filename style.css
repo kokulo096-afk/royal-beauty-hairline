@@ -19,7 +19,7 @@ body {
   background: #3d2b1f;
   padding: 14px 50px;
   position: sticky;
-  z-index: 1000;
+  z-index: 100;
   box-shadow: 0 3px 12px rgba(0,0,0,0.2);
 }
  
